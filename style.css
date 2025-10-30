@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+} 
+
+html {
+    font-size: 24px;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+}
+
+p {
+    font-size: 1rem;
+    /* text-align: center; */
+}
+
+.container {
+    max-width: 700px; /* 661px */
+    text-align: center;
+    margin: 0 auto;
+    padding: 0 20px; /* 0 */
+}
+
+.container.centered {
+    text-align: center;
+}
+
+.highlight {
+    font-size: 1.15rem;
+}
+
+.social-icons {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul.social-icons > li {
+    display: inline;
+    padding-right: 20px;
+}
+
+ul.social-icons > li > a > svg {
+    fill: #a7aae1;
+    transition: fill .7s ease;
+    width: 32px
+}
+
+ul.social-icons > li > a > svg:hover {
+    fill: #5a2479;
+}
+
+ul.social-icons > li:last-child {
+    padding-right: 0;
+}
+
+ul.social-icons > li > a {
+    text-decoration: none;
+}
+
+.copy {
+    color: rgb(0, 0, 0);
+    /* opacity: 0.5: */
+    /* color: #000000;*/
+    text-decoration: none;
+}
+
+.copy:hover {
+    text-decoration: underline;
+}
